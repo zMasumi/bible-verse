@@ -1,0 +1,54 @@
+<div id="page-wrapper" style="background-color: #f4ecd8; padding: 40px; min-height: 80vh; display: flex; flex-direction: column; justify-content: center; align-items: center; font-family: 'Georgia', 'Times New Roman', serif; transition: background 0.4s ease;">
+    
+    <div style="background-color: #fffdf7; border: 1px solid #d2b48c; box-shadow: 0 10px 20px rgba(0,0,0,0.1); max-width: 600px; width: 100%; padding: 50px 40px; text-align: center; border-radius: 6px; margin-bottom: 30px;">
+        
+        <div style="color: #8b0000; font-size: 28px; margin-bottom: 10px;">✝</div>
+        <h2 style="text-transform: uppercase; letter-spacing: 3px; color: #666; font-size: 12px; margin-bottom: 30px; border-bottom: 1px solid #e0d0b5; padding-bottom: 15px;">
+            Verse of the Day
+        </h2>
+
+        <p style="font-size: 1.6rem; line-height: 1.8; color: #222; font-style: italic; margin-bottom: 25px;">
+            "For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life."
+        </p>
+
+        <p style="font-size: 1.1rem; font-weight: bold; color: #8b0000; letter-spacing: 1px;">
+            - John 3:16
+        </p>
+    </div>
+
+    <div style="display: flex; gap: 15px;">
+        <button onclick="addBackground()" style="background-color: #4a5d23; color: #fffdf7; border: 1px solid #2d3815; padding: 10px 20px; font-family: 'Georgia', serif; font-size: 1rem; cursor: pointer; border-radius: 3px; box-shadow: 0 3px 6px rgba(0,0,0,0.15);">
+            Add Background
+        </button>
+        <button onclick="removeBackground()" style="background-color: #8b0000; color: #fffdf7; border: 1px solid #5a0000; padding: 10px 20px; font-family: 'Georgia', serif; font-size: 1rem; cursor: pointer; border-radius: 3px; box-shadow: 0 3px 6px rgba(0,0,0,0.15);">
+            Remove Background
+        </button>
+    </div>
+</div>
+
+<script>
+    /**
+     * Documentation:
+     * Function: addBackground
+     * Purpose: Manipulates the DOM to add a scenic sky background image to the main wrapper container.
+     */
+    function addBackground() {
+        const wrapper = document.getElementById('page-wrapper');
+        // Adds a majestic clouds/sky image from Unsplash
+        wrapper.style.backgroundImage = "url('https://images.unsplash.com/photo-1464802686167-b939a6910659?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80')";
+        wrapper.style.backgroundSize = "cover";
+        wrapper.style.backgroundPosition = "center";
+    }
+
+    /**
+     * Documentation:
+     * Function: removeBackground
+     * Purpose: Manipulates the DOM to remove the background image and restore the default parchment color.
+     */
+    function removeBackground() {
+        const wrapper = document.getElementById('page-wrapper');
+        // Clears the image and ensures the default color remains
+        wrapper.style.backgroundImage = "none";
+        wrapper.style.backgroundColor = "#f4ecd8";
+    }
+</script>
